@@ -816,8 +816,140 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
   .progress-tracker.passed .locked-msg { display: none; }
   .progress-tracker:not(.passed) .passed-msg { display: none; }
 </style>
+<!--RBP-VISUAL-START-->
+<style>
+/* === RBP VISUAL SYSTEM v1 — generated, do not hand-edit === */
+/* Tier accent, set by body[data-tier] */
+body { --tier: var(--sage); }
+body[data-tier="intermediate"] { --tier: var(--terracotta-soft); }
+body[data-tier="expert"] { --tier: var(--terracotta); }
+body[data-tier="free"] { --tier: var(--sage); }
+
+/* ---------- Cover / hero ---------- */
+.hero { position: relative; }
+.hero::before {
+  content: ""; display: block; width: 54px; height: 5px; border-radius: 999px;
+  background: var(--tier); margin-bottom: 1.4rem;
+}
+.hero-emblem { display: block; width: 66px; height: 66px; margin-bottom: 1.2rem; color: var(--tier); }
+.hero-emblem svg { display: block; width: 100%; height: 100%; }
+
+/* ---------- Chapter chips + section ornament ---------- */
+section.chapter { position: relative; }
+section.chapter::before {
+  content: ""; position: absolute; top: -6px; left: 50%; transform: translateX(-50%) rotate(45deg);
+  width: 9px; height: 9px; background: var(--paper); border: 1.5px solid var(--line);
+}
+section.chapter > .chapter-num {
+  position: relative; padding-left: 2.8rem; min-height: 2.1rem;
+  display: flex; align-items: center; margin-bottom: 0.5rem;
+}
+section.chapter > .chapter-num::before {
+  content: ""; position: absolute; left: 0; top: 50%; transform: translateY(-50%);
+  width: 2.1rem; height: 2.1rem; border-radius: 50%; border: 1.5px solid var(--sage);
+  background: var(--sage-bg) center no-repeat; background-size: 1.2rem 1.2rem;
+}
+#s1 > .chapter-num::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235C6B4F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='11' cy='11' r='6'/><line x1='20' y1='20' x2='15.5' y2='15.5'/></svg>"); }
+#s2 > .chapter-num::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235C6B4F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='9' cy='12' r='6'/><circle cx='15' cy='12' r='6'/></svg>"); }
+#s3 > .chapter-num::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235C6B4F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M4 10v4l11 4V6z'/><path d='M15 9a3 3 0 0 1 0 6'/></svg>"); }
+#s4 > .chapter-num::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235C6B4F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='9' cy='8' r='3'/><path d='M3 20v-1a5 5 0 0 1 10 0v1'/><path d='M16 6.5a3 3 0 0 1 0 5.5'/><path d='M17 14.5a5 5 0 0 1 4 4.5v1'/></svg>"); }
+#s5 > .chapter-num::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235C6B4F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M7 3h7l4 4v14H7z'/><line x1='10' y1='7' x2='12' y2='7'/><line x1='10' y1='11' x2='16' y2='11'/><line x1='10' y1='15' x2='16' y2='15'/></svg>"); }
+#s6 > .chapter-num::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235C6B4F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M12 21v-8'/><path d='M12 13c0-3 2.5-5 6-5 0 3-2.5 5-6 5z'/><path d='M12 15c0-2.5-2-4.5-5-4.5 0 2.5 2 4.5 5 4.5z'/></svg>"); }
+#s7 > .chapter-num::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235C6B4F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M4 20h4v-4h4v-4h4v-4h4'/></svg>"); }
+#s8 > .chapter-num::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235C6B4F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M12 4l2.2 4.6 5 .7-3.6 3.5.9 5L12 19.4 7.5 21.8l.9-5L4.8 9.3l5-.7z'/></svg>"); }
+
+/* ---------- term-block: a "definition" marker ---------- */
+.term-block {
+  position: relative;
+  background: linear-gradient(90deg, rgba(168,64,31,0.06), rgba(168,64,31,0) 62%);
+  border-radius: 0 8px 8px 0;
+  padding: 0.55rem 1rem 0.6rem 1.25rem;
+}
+.term-block .term-label { position: relative; padding-left: 1.7rem; }
+.term-block .term-label::before {
+  content: ""; position: absolute; left: 0; top: 0.16em; width: 1.2rem; height: 1.2rem;
+  background: center/contain no-repeat url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23A8401F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M6 3h12v18l-6-4-6 4z'/></svg>");
+}
+
+/* ---------- callout-box: a "key idea" ---------- */
+.callout-box { position: relative; border-top: 3px solid var(--terracotta-soft); }
+.callout-box h3 { position: relative; padding-left: 2rem; }
+.callout-box h3::before {
+  content: ""; position: absolute; left: 0; top: 0.02em; width: 1.5rem; height: 1.5rem;
+  background: center/contain no-repeat url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C75A36' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M9 18h6'/><path d='M10 21h4'/><path d='M12 3a6 6 0 0 0-4 10c.7.7 1 1.4 1 2h6c0-.6.3-1.3 1-2a6 6 0 0 0-4-10z'/></svg>");
+}
+
+/* ---------- quiz: header icon + accessible feedback states ---------- */
+.quiz-header h3 { position: relative; padding-left: 2rem; }
+.quiz-header h3::before {
+  content: ""; position: absolute; left: 0; top: 0.02em; width: 1.5rem; height: 1.5rem;
+  background: center/contain no-repeat url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235C6B4F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M9 4h6v3H9z'/><path d='M9 5H6v15h12V5h-3'/><path d='M8.5 13l2 2 4-4'/></svg>");
+}
+.quiz-q .feedback.show { position: relative; padding-left: 2.3rem; }
+.quiz-q .feedback::before {
+  content: ""; position: absolute; left: 0.7rem; top: 0.55rem; width: 1.2rem; height: 1.2rem;
+  background: center/contain no-repeat;
+}
+.quiz-q .feedback.correct::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2333502B' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='12' r='9'/><path d='M8 12l3 3 5-5'/></svg>"); }
+.quiz-q .feedback.incorrect::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%237A2E16' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'><path d='M20 12a8 8 0 1 1-2.3-5.6'/><path d='M20 4v4h-4'/></svg>"); }
+
+/* ---------- case (Practice scenario): step-into-a-situation ---------- */
+.case { position: relative; }
+.case-title { position: relative; padding-left: 3rem; }
+.case-title::before {
+  content: ""; position: absolute; left: 1.5rem; top: 50%; transform: translateY(-50%);
+  width: 1.35rem; height: 1.35rem; background: center/contain no-repeat;
+  background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FAF6EE' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7z'/><circle cx='12' cy='12' r='3'/></svg>");
+}
+.case-situation .label, .case-lens .label { position: relative; padding-left: 1.6rem; }
+.case-situation .label::before, .case-lens .label::before {
+  content: ""; position: absolute; left: 0; top: 0.05em; width: 1.15rem; height: 1.15rem;
+  background: center/contain no-repeat;
+}
+.case-situation .label::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235C6B4F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z'/><circle cx='12' cy='10' r='2.5'/></svg>"); }
+.case-lens .label::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23A8401F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7z'/><circle cx='12' cy='12' r='3'/></svg>"); }
+
+/* ---------- Certificate progress + completion state ---------- */
+.progress-bar-fill { background: linear-gradient(90deg, var(--sage), #6f8062); }
+.progress-tracker.passed { border-color: var(--sage); background: var(--sage-bg); }
+.progress-tracker.passed .passed-msg { position: relative; padding-left: 2rem; color: #33502B; font-weight: 700; }
+.progress-tracker.passed .passed-msg::before {
+  content: ""; position: absolute; left: 0; top: -0.05em; width: 1.5rem; height: 1.5rem;
+  background: center/contain no-repeat url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2333502B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='9' r='5'/><path d='M9.7 12.5l-1.7 8.5 4-2 4 2-1.7-8.5'/><path d='M10 9l1.5 1.5 3-3'/></svg>");
+}
+
+/* ---------- Optional explanatory diagram component ---------- */
+.diagram-figure {
+  margin: 2rem 0; padding: 1.4rem 1.5rem; background: var(--paper-raised);
+  border: 1px solid var(--line); border-radius: 12px;
+}
+.diagram-figure figcaption {
+  font-family: 'Lora', serif; font-weight: 600; color: var(--ink);
+  font-size: 1.05rem; margin-bottom: 1rem;
+}
+.flow-step { display: flex; align-items: flex-start; gap: 0.9rem; padding: 0.35rem 0; }
+.flow-step .n {
+  flex-shrink: 0; width: 1.9rem; height: 1.9rem; border-radius: 50%;
+  background: var(--tier); color: var(--paper); font-family: 'Atkinson Hyperlegible', sans-serif;
+  font-weight: 700; display: flex; align-items: center; justify-content: center; font-size: 0.95rem;
+}
+.flow-step .t { padding-top: 0.15rem; }
+.flow-arm { width: 1.9rem; display: flex; justify-content: center; color: var(--line); line-height: 1; }
+
+/* ---------- Print + motion ---------- */
+@media print {
+  .hero-emblem, .hero::before, section.chapter::before { display: none !important; }
+  .term-block { background: none !important; }
+  .diagram-figure { break-inside: avoid; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .progress-bar-fill { transition: none; }
+}
+/* === END RBP VISUAL SYSTEM === */
+</style>
+<!--RBP-VISUAL-END-->
 </head>
-<body>
+<body data-tier="free">
 
 <a href="#main" class="skip-link">Skip to course content</a>
 
@@ -827,18 +959,19 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
 </div>
 
 <header class="hero">
+  <div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="29.5" stroke-opacity="0.3"/><circle cx="32" cy="32" r="25"/><line x1="47.4" y1="46.3" x2="50.3" y2="49"/><line x1="36" y1="52.6" x2="36.8" y2="56.5"/><line x1="23.1" y1="51" x2="21.4" y2="54.7"/><line x1="13.6" y1="42.2" x2="10.1" y2="44.1"/><line x1="11.2" y1="29.4" x2="7.2" y2="29"/><line x1="16.6" y1="17.7" x2="13.7" y2="15"/><line x1="28" y1="11.4" x2="27.2" y2="7.5"/><line x1="40.9" y1="13" x2="42.6" y2="9.3"/><line x1="50.4" y1="21.8" x2="53.9" y2="19.9"/><line x1="52.8" y1="34.6" x2="56.8" y2="35"/><path d="M32 23 L32 41 M25 30 L32 23 L39 30"/></svg></div>
   <p class="eyebrow">A free course</p>
   <h1>Lived Experience to Effective Advocacy</h1>
-  <p class="hero-lede">You already know what's wrong. This course gives that knowledge words that travel — into a grievance form, a public comment, a coalition meeting — so it can do more than sit with you.</p>
-  <span class="free-badge">Free for anyone with lived experience</span>
+  <p class="hero-lede">You already know what's wrong. This course gives that knowledge words that travel (into a grievance form, a public comment, a coalition meeting) so it can do more than sit with you.</p>
+  <span class="free-badge">Free for everyone</span>
 </header>
 
 <nav class="toc" aria-label="Course sections">
   <ol>
     <li><a href="#s1"><span class="toc-num">1</span><span class="toc-title">Housing is a right, not a report card</span><span class="toc-arrow" aria-hidden="true">&#8594;</span></a></li>
     <li><a href="#s2"><span class="toc-num">2</span><span class="toc-title">Naming what you already know</span><span class="toc-arrow" aria-hidden="true">&#8594;</span></a></li>
-    <li><a href="#s3"><span class="toc-num">3</span><span class="toc-title">How the system is supposed to work — and where it breaks</span><span class="toc-arrow" aria-hidden="true">&#8594;</span></a></li>
-    <li><a href="#s4"><span class="toc-num">4</span><span class="toc-title">Speaking up — from frustration to advocacy</span><span class="toc-arrow" aria-hidden="true">&#8594;</span></a></li>
+    <li><a href="#s3"><span class="toc-num">3</span><span class="toc-title">How the system is supposed to work, and where it breaks</span><span class="toc-arrow" aria-hidden="true">&#8594;</span></a></li>
+    <li><a href="#s4"><span class="toc-num">4</span><span class="toc-title">Speaking up: from frustration to advocacy</span><span class="toc-arrow" aria-hidden="true">&#8594;</span></a></li>
     <li><a href="#s5"><span class="toc-num">5</span><span class="toc-title">You're not the first, and you're not alone</span><span class="toc-arrow" aria-hidden="true">&#8594;</span></a></li>
   </ol>
 </nav>
@@ -852,27 +985,27 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
   <p class="felt-line">If I had just made better choices, this wouldn't have happened to me.</p>
 
   <div class="body-copy">
-    <p>That idea is everywhere. It's in how shelters are funded, how laws get written, how people look away on the street. It treats housing like a reward for good behavior — something you earn by being responsible enough, sober enough, employed enough, grateful enough.</p>
-    <p>It's also wrong. Not just unkind — wrong, as a matter of fact and as a matter of law.</p>
+    <p>That idea is everywhere. It's in how shelters are funded, how laws get written, how people look away on the street. It treats housing like a reward for good behavior: something you earn by being responsible enough, sober enough, employed enough, grateful enough.</p>
+    <p>It's also wrong. Not just unkind. Wrong, as a matter of fact and under international human rights law.</p>
 
     <div class="term-block">
       <span class="term-label">Housing is recognized as a human right.</span>
-      Not a privilege, not a prize, not a pass/fail test of someone's character. The right to housing shows up in international human rights law (including documents the United States has signed onto), and increasingly in how courts, cities, and advocates talk about homelessness as a policy failure — not a personal one.
+      Not a privilege, not a prize, not a pass/fail test of someone's character. The right to housing is written into international human rights law: Article 25 of the Universal Declaration of Human Rights, which the United States helped write, and Article 11 of the International Covenant on Economic, Social and Cultural Rights, which the United States signed in 1977 but has never ratified. So it is not yet a right you can enforce in a U.S. court, and in 2024 (Grants Pass v. Johnson) the Supreme Court allowed cities to punish people for sleeping outside. Many cities and advocates still treat homelessness as a policy failure, not a personal one, and human rights law is the standard they hold it to.
     </div>
 
-    <p>That distinction matters more than it might seem. If homelessness is a personal failure, the fix is fixing the <em>person</em> — therapy, job training, willpower, moral improvement. If homelessness is a rights violation, the fix is fixing the <em>conditions</em> — housing supply, wages, healthcare access, discrimination, the systems that failed long before any one person did.</p>
-    <p>Both things can be true at once: a person's life can include real struggles — addiction, illness, trauma, bad decisions, all of it — <strong>and</strong> the housing crisis they're caught in can still be a structural failure, not a verdict on their worth. These aren't competing explanations. Untreated illness and unaffordable housing can both be true in the same life, at the same time, without one cancelling out the other.</p>
-    <p>This isn't about denying responsibility or struggle. It's about putting them in their right place — as part of a person's story, not as the reason millions of people don't have homes in one of the wealthiest countries in the world.</p>
+    <p>That distinction matters more than it might seem. If homelessness is a personal failure, the fix is fixing the <em>person</em>: therapy, job training, willpower, moral improvement. If homelessness is a rights violation, the fix is fixing the <em>conditions</em>: housing supply, wages, healthcare access, discrimination, the systems that failed long before any one person did.</p>
+    <p>Both things can be true at once: a person's life can include real struggles (addiction, illness, trauma, bad decisions, all of it) <strong>and</strong> the housing crisis they're caught in can still be a structural failure, not a verdict on their worth. These aren't competing explanations. Untreated illness and unaffordable housing can both be true in the same life, at the same time, without one cancelling out the other.</p>
+    <p>This isn't about denying responsibility or struggle. It's about putting them in their right place, as part of a person's story, not as the reason 771,480 people were counted without a home on a single night in January 2024 (HUD's highest count on record) in one of the wealthiest countries in the world.</p>
 
     <div class="callout-box">
       <h3>Why this matters for advocacy, specifically</h3>
-      <p style="margin:0;">Once housing is understood as a right, the questions change. Instead of "what did this person do wrong," the question becomes <strong>"what right was violated, and by what system?"</strong> That's a question with an answer you can act on. You don't need a law degree to use this lens — just the habit of noticing, every time someone (including yourself) explains homelessness as a personal failing, that there's a more accurate explanation sitting right there.</p>
+      <p style="margin:0;">Once housing is understood as a right, the questions change. Instead of "what did this person do wrong," the question becomes <strong>"what right was violated, and by what system?"</strong> That's a question with an answer you can act on. You don't need a law degree to use this lens, just the habit of noticing, every time someone (including yourself) explains homelessness as a personal failing, that there's a more accurate explanation sitting right there.</p>
     </div>
   </div>
 
   <div class="quiz" aria-label="Section 1 check-in">
     <div class="quiz-header"><h3>Quick check-in</h3></div>
-    <p class="quiz-sub">Not a test — just a chance to notice what shifted.</p>
+    <p class="quiz-sub">Not a test, just a chance to notice what shifted.</p>
 
     <div class="quiz-q" data-correct="b">
       <p class="qtext">1. According to international human rights law, housing is considered:</p>
@@ -911,7 +1044,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
     <div class="case-body">
       <div class="case-situation">
         <span class="label">The situation</span>
-        Daniel lost his apartment after a layoff. He has bipolar disorder, which became harder to manage without stable housing or consistent access to his medication. Over the next year, he cycled between a friend's couch, his car, and a shelter. A caseworker's intake notes described him as "uncooperative" after he missed two appointments — both times because he had no reliable transportation and the shelter's pay phone was broken.
+        Daniel lost his apartment after a layoff. He has bipolar disorder, which became harder to manage without stable housing or consistent access to his medication. Over the next year, he cycled between a friend's couch, his car, and a shelter. A caseworker's intake notes described him as "uncooperative" after he missed two appointments, both times because he had no reliable transportation and the shelter's pay phone was broken.
       </div>
       <div class="compare">
         <div class="failure-read">
@@ -920,12 +1053,12 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
         </div>
         <div class="rights-read">
           <span class="label">Rights lens</span>
-          Daniel lost stable housing because of an economic shock he didn't cause. His access to medication and mental health stability was disrupted <em>by housing loss</em> — the system had no plan for that. The missed appointments were a transportation and infrastructure problem, not a character problem.
+          Daniel lost stable housing because of an economic shock he didn't cause. His access to medication and mental health stability was disrupted <em>by housing loss</em>. The system had no plan for that. The missed appointments were a transportation and infrastructure problem, not a character problem.
         </div>
       </div>
       <div class="case-lens">
         <span class="label">The advocacy lens in action</span>
-        A rights-based read doesn't ask Daniel to be a perfect client. It asks: why didn't the shelter have working communication access? Why was medication continuity treated as Daniel's problem to solve alone? Those are answerable questions — and answering them helps the next person in Daniel's position, not just him.
+        A rights-based read doesn't ask Daniel to be a perfect client. It asks: why didn't the shelter have working communication access? Why was medication continuity treated as Daniel's problem to solve alone? Those are answerable questions, and answering them helps the next person in Daniel's position, not just him.
       </div>
     </div>
   </div>
@@ -938,33 +1071,33 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
   <p class="felt-line">Watched but not seen.</p>
 
   <div class="body-copy">
-    <p>If you've lived through homelessness, you already understand things most people only read about: what it feels like to be watched but not seen, to ask for help and be treated like a risk, to lose privacy the moment you lose a door that locks. You just may not have had the words attached to those experiences. This section gives you that language — not to replace what you know, but to make it usable in rooms where that language carries weight.</p>
+    <p>If you've lived through homelessness, you already understand things most people only read about: what it feels like to be watched but not seen, to ask for help and be treated like a risk, to lose privacy the moment you lose a door that locks. You just may not have had the words attached to those experiences. This section gives you that language, not to replace what you know, but to make it usable in rooms where that language carries weight.</p>
 
     <div class="term-block">
       <span class="term-label">Privacy</span>
-      The right to not have your business — medical, financial, personal — exposed without your consent. Sleeping somewhere visible, having a caseworker discuss your file in a waiting room, or being searched without explanation are all privacy issues, even when no one calls them that.
+      The right to not have your business (medical, financial, personal) exposed without your consent. Sleeping somewhere visible, having a caseworker discuss your file in a waiting room, or being searched without explanation are all privacy issues, even when no one calls them that.
     </div>
 
     <div class="callout-box">
       <h3>A specific and common privacy problem: information shared without your consent</h3>
-      <p>Shelters and service providers often share information about you — what you disclosed at intake, your history, sometimes even your diagnosis — with other staff or partner organizations. Sometimes this happens for good reasons. Often it happens because no one built a real privacy policy, and information moves around informally, with no consent asked.</p>
-      <p>Here's the clarification that trips most people up: <strong>HIPAA — the federal law most people associate with medical privacy — generally applies to healthcare providers, health plans, and their business associates. It does not automatically cover shelters, case management agencies, or most homeless service providers</strong>, because they aren't typically "covered entities" under that law. This is genuinely confusing, and providers sometimes over-claim HIPAA protection that doesn't apply to them — or use the fact that HIPAA doesn't apply as an excuse to treat your information carelessly. Neither is right.</p>
-      <p style="margin:0;">What does apply, even without HIPAA: <strong>you still have the right to ask how your information is used, who it's shared with, and why</strong> — and a provider can choose to have a real, written privacy policy even when no federal law forces them to. Many shelters and CoCs (Continuums of Care) have data-sharing agreements tied to HMIS (the database many shelters use to track clients). You can ask to see that policy. Asking is not a confrontation; it's a reasonable, fair question.</p>
+      <p>Shelters and service providers often share information about you (what you disclosed at intake, your history, sometimes even your diagnosis) with other staff or partner organizations. Sometimes this happens for good reasons. Often it happens because no one built a real privacy policy, and information moves around informally, with no consent asked.</p>
+      <p>Here's the clarification that trips most people up: <strong>HIPAA, the federal law most people associate with medical privacy, generally applies to healthcare providers, health plans, and their business associates. It does not automatically cover shelters, case management agencies, or most homeless service providers</strong>, because they aren't typically "covered entities" under that law. This is genuinely confusing, and providers sometimes over-claim HIPAA protection that doesn't apply to them, or use the fact that HIPAA doesn't apply as an excuse to treat your information carelessly. Neither is right.</p>
+      <p style="margin:0;">What does apply, even without HIPAA: <strong>you still have the right to ask how your information is used, who it's shared with, and why</strong>, and agencies that enter your information into HMIS (the shared database many shelters use to track clients) must follow HUD's HMIS privacy standards, which include having a privacy policy and posting a privacy notice where intake happens. Many shelters and CoCs (Continuums of Care) also have data-sharing agreements. You can ask to see both. Asking is not a confrontation; it's a reasonable, fair question.</p>
     </div>
 
     <div class="term-block">
       <span class="term-label">Dignity</span>
-      The right to be treated as a full person, not a problem to be managed. Being talked over, talked down to, or talked about in front of you violates dignity — regardless of whether the words used were technically "polite."
+      The right to be treated as a full person, not a problem to be managed. Being talked over, talked down to, or talked about in front of you violates dignity, regardless of whether the words used were technically "polite."
     </div>
 
     <div class="term-block">
       <span class="term-label">Autonomy</span>
-      The right to make decisions about your own life — including decisions a provider might not personally agree with. Being forced into a program or treatment plan with no real alternative offered is an autonomy violation, even if the program is well-intentioned.
+      The right to make decisions about your own life, including decisions a provider might not personally agree with. Being forced into a program or treatment plan with no real alternative offered is an autonomy violation, even if the program is well-intentioned.
     </div>
 
     <div class="term-block">
       <span class="term-label">Due process</span>
-      The right to a fair, transparent process before something is taken from you — a shelter bed, a benefit, a service. Being denied or removed with no clear reason, no chance to respond, and no appeal is a due process failure.
+      The right to a fair, transparent process before something is taken from you: a shelter bed, a benefit, a service. Being denied or removed with no clear reason, no chance to respond, and no appeal is a due process failure. The Constitution's due process rules bind government, not private nonprofits, but programs funded by HUD homeless grants must use a formal process that recognizes your rights before ending your assistance.
     </div>
 
     <p>These aren't abstract legal ideas. They're things you've likely lived through and recognized as wrong before you had a name for them. Naming them is what makes them arguable.</p>
@@ -972,7 +1105,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
 
   <div class="quiz" aria-label="Section 2 check-in">
     <div class="quiz-header"><h3>Quick check-in</h3></div>
-    <p class="quiz-sub">Not a test — just a chance to notice what shifted.</p>
+    <p class="quiz-sub">Not a test, just a chance to notice what shifted.</p>
 
     <div class="quiz-q" data-correct="b">
       <p class="qtext">1. A caseworker discusses your medical history with another staff member while you're standing nearby, without asking you first. This is most directly a violation of:</p>
@@ -1014,7 +1147,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
       </div>
       <div class="case-lens">
         <span class="label">Reading it through rights language</span>
-        This isn't just "Renee broke a rule." It's a due process failure — no clear information given upfront, no warning, no chance to respond before consequences hit. Naming it this way doesn't deny that a rule existed; it identifies exactly what went wrong in how it was enforced, which is the part that's actually fixable.
+        This isn't just "Renee broke a rule." It's a due process failure: no clear information given upfront, no warning, no chance to respond before consequences hit. Naming it this way doesn't deny that a rule existed; it identifies exactly what went wrong in how it was enforced, which is the part that's actually fixable.
       </div>
     </div>
   </div>
@@ -1028,7 +1161,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
       </div>
       <div class="case-lens">
         <span class="label">Reading it through rights language</span>
-        HIPAA didn't apply here — the shelter isn't a healthcare provider — so Tom might assume he has no recourse. He does. He can ask what information-sharing agreement exists between the shelter and that partner organization, whether he consented to it (he didn't), and what the shelter's actual privacy policy says. The absence of HIPAA doesn't mean the absence of any right to ask.
+        HIPAA didn't apply here (the shelter isn't a healthcare provider) so Tom might assume he has no recourse. He does. He can ask what information-sharing agreement exists between the shelter and that partner organization, whether he consented to it (he didn't), and what the shelter's actual privacy policy says. The absence of HIPAA doesn't mean the absence of any right to ask.
       </div>
     </div>
   </div>
@@ -1037,15 +1170,15 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
 <!-- SECTION 3 -->
 <section class="chapter" id="s3" aria-labelledby="s3-h">
   <p class="chapter-num">Section Three</p>
-  <h2 id="s3-h">How the system is supposed to work — and where it breaks</h2>
+  <h2 id="s3-h">How the system is supposed to work, and where it breaks</h2>
   <p class="felt-line">There's a rule, but no one will tell me what it is.</p>
 
   <div class="body-copy">
-    <p>Most systems built to help people experiencing homelessness are built on real protections — laws, policies, funding requirements that exist specifically to prevent harm. Knowing what's <em>supposed</em> to happen is what lets you recognize when it doesn't.</p>
+    <p>Most systems built to help people experiencing homelessness are built on real protections: laws, policies, funding requirements that exist specifically to prevent harm. Knowing what's <em>supposed</em> to happen is what lets you recognize when it doesn't.</p>
 
     <div class="callout-box">
       <h3>What's supposed to happen, broadly</h3>
-      <p>Shelters and services are supposed to operate under clear, communicated policies — not arbitrary staff discretion. People are supposed to have a way to appeal decisions that affect their access to housing or services. Discrimination based on disability, race, gender, or other protected categories is illegal, even within homeless services. Reasonable accommodations are supposed to be made for disabilities — including mental health conditions — under laws like the Americans with Disabilities Act.</p>
+      <p>Shelters and services are supposed to operate under clear, communicated policies, not arbitrary staff discretion. People are supposed to have a way to appeal decisions that affect their access to housing or services. Discrimination based on disability, race, gender, or other protected categories is illegal, even within homeless services. Reasonable accommodations are supposed to be made for disabilities, including mental health conditions, under laws like the Americans with Disabilities Act.</p>
     </div>
 
     <div class="callout-box">
@@ -1055,25 +1188,25 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
 
     <div class="term-block">
       <span class="term-label">Where it breaks without anyone meaning it to: cognitive bias</span>
-      Staff are people, and people carry unintentional biases — assumptions that form quickly, without anyone deciding to be unfair. A few that show up often: assuming someone is being "difficult" rather than asking why they missed an appointment; remembering one bad interaction and treating it as the whole picture of someone (confirmation bias); judging someone's tone or appearance as a stand-in for their honesty. None of this requires bad intent — it requires being human, under time pressure, making fast judgments. But the impact on the person experiencing it is the same either way. Naming bias as a <em>pattern</em>, rather than a character accusation against one staff member, often makes it easier to raise without the conversation becoming defensive.
+      Staff are people, and people carry unintentional biases: assumptions that form quickly, without anyone deciding to be unfair. A few that show up often: assuming someone is being "difficult" rather than asking why they missed an appointment; remembering one bad interaction and treating it as the whole picture of someone (confirmation bias); judging someone's tone or appearance as a stand-in for their honesty. None of this requires bad intent. It requires being human, under time pressure, making fast judgments. But the impact on the person experiencing it is the same either way. Naming bias as a <em>pattern</em>, rather than a character accusation against one staff member, often makes it easier to raise without the conversation becoming defensive.
     </div>
 
     <div class="term-block">
       <span class="term-label">A related, specific problem: informal diagnosis</span>
-      Sometimes a caseworker or staff member — without medical training — will describe someone as "clearly bipolar" or "obviously schizophrenic," assigning a diagnosis based on behavior they observed, not a clinical evaluation. Even when well-meant, this is outside their scope and can follow a person through a file or a reputation without ever being accurate. You have the right to ask where a label in your file came from, and whether it reflects an actual diagnosis from a qualified provider — or a guess.
+      Sometimes a caseworker or staff member, without medical training, will describe someone as "clearly bipolar" or "obviously schizophrenic," assigning a diagnosis based on behavior they observed, not a clinical evaluation. Even when well-meant, this is outside their scope and can follow a person through a file or a reputation without ever being accurate. You have the right to ask where a label in your file came from, and whether it reflects an actual diagnosis from a qualified provider, or a guess.
     </div>
 
     <div class="callout-box">
       <h3>A note on language, because it matters here specifically</h3>
-      <p>Nobody would say a person has "physical illness" and leave it at that. A broken arm, diabetes, and cancer are not the same condition, don't come from the same cause, don't get treated the same way, and don't lead to the same future. Lumping them together would tell you almost nothing — and it would erase what each person actually needs.</p>
-      <p>"Mental illness" gets used the same flattening way, but rarely gets questioned the same way. Depression, schizophrenia, PTSD, bipolar disorder, and anxiety are not the same condition. They have different causes, different courses, different treatments, and different prognoses — just like physical illness does.</p>
-      <p style="margin:0;">Naming the actual condition — when you know it, and when it's relevant — isn't a technicality. It's the difference between being seen as a person with a specific, real experience, or being filed away under a label that explains nothing and assumes everything.</p>
+      <p>Nobody would say a person has "physical illness" and leave it at that. A broken arm, diabetes, and cancer are not the same condition, don't come from the same cause, don't get treated the same way, and don't lead to the same future. Lumping them together would tell you almost nothing, and it would erase what each person actually needs.</p>
+      <p>"Mental illness" gets used the same flattening way, but rarely gets questioned the same way. Depression, schizophrenia, PTSD, bipolar disorder, and anxiety are not the same condition. They have different causes, different courses, different treatments, and different prognoses, just like physical illness does.</p>
+      <p style="margin:0;">Naming the actual condition (when you know it, and when it's relevant) isn't a technicality. It's the difference between being seen as a person with a specific, real experience, or being filed away under a label that explains nothing and assumes everything.</p>
     </div>
   </div>
 
   <div class="quiz" aria-label="Section 3 check-in">
     <div class="quiz-header"><h3>Quick check-in</h3></div>
-    <p class="quiz-sub">Not a test — just a chance to notice what shifted.</p>
+    <p class="quiz-sub">Not a test, just a chance to notice what shifted.</p>
 
     <div class="quiz-q" data-correct="b">
       <p class="qtext">1. A shelter has a written policy, but staff apply it differently depending on their mood or opinion of a resident. This is an example of:</p>
@@ -1115,7 +1248,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
       </div>
       <div class="case-lens">
         <span class="label">Reading it through rights language</span>
-        This is a reasonable accommodation request for a documented condition — PTSD, named specifically — not a special favor. "We don't do exceptions" treats a legal accommodation right as if it were a personal preference being indulged.
+        This is a reasonable accommodation request for a documented condition (PTSD, named specifically), not a special favor. "We don't do exceptions" treats a legal accommodation right as if it were a personal preference being indulged.
       </div>
     </div>
   </div>
@@ -1125,7 +1258,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
     <div class="case-body">
       <div class="case-situation">
         <span class="label">The situation</span>
-        Priya missed two consecutive check-in appointments. A caseworker's notes described her as "uncooperative" and "likely has some kind of personality disorder" — a label with no clinical basis, based only on missed appointments and a terse tone in one conversation. In reality, Priya had been navigating a medical emergency with her child and had no way to call ahead.
+        Priya missed two consecutive check-in appointments. A caseworker's notes described her as "uncooperative" and "likely has some kind of personality disorder", a label with no clinical basis, based only on missed appointments and a terse tone in one conversation. In reality, Priya had been navigating a medical emergency with her child and had no way to call ahead.
       </div>
       <div class="case-lens">
         <span class="label">Reading it through rights language</span>
@@ -1138,7 +1271,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
 <!-- SECTION 4 -->
 <section class="chapter" id="s4" aria-labelledby="s4-h">
   <p class="chapter-num">Section Four</p>
-  <h2 id="s4-h">Speaking up — from frustration to advocacy</h2>
+  <h2 id="s4-h">Speaking up: from frustration to advocacy</h2>
   <p class="felt-line">It wasn't fair, and I didn't know what to do about it.</p>
 
   <div class="body-copy">
@@ -1147,32 +1280,32 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
     <div class="callout-box">
       <h3>Describing an incident so it lands</h3>
       <p><strong>Instead of:</strong> "They were rude to me and it wasn't fair."</p>
-      <p style="margin:0;"><strong>Try:</strong> "On [date], at [location], I was told [what happened], with no explanation given and no chance to respond. This affected [specific impact — lost bed, missed appointment, etc.]."</p>
+      <p style="margin:0;"><strong>Try:</strong> "On [date], at [location], I was told [what happened], with no explanation given and no chance to respond. This affected [specific impact: lost bed, missed appointment, etc.]."</p>
     </div>
-    <p>Specific, dated, factual descriptions are harder to dismiss than general complaints — not because your feelings aren't valid, but because decision-makers are trained to respond to specifics.</p>
+    <p>Specific, dated, factual descriptions are harder to dismiss than general complaints, not because your feelings aren't valid, but because decision-makers are trained to respond to specifics.</p>
 
     <div class="term-block">
       <span class="term-label">Who to tell, in order of escalation</span>
       1. The front-line staff member or their direct supervisor (often resolves smaller issues fastest)<br>
-      2. The agency's formal grievance or complaint process (every federally funded shelter is required to have one — ask for it by name)<br>
+      2. The agency's formal grievance or complaint process (programs funded by HUD homeless grants must use a formal process before ending your assistance, and many shelters have a written grievance policy. Ask for it by name)<br>
       3. An outside advocacy organization or legal aid service (for patterns, discrimination, or unresolved complaints)<br>
-      4. Local oversight bodies — city council, continuum of care boards, ombudsperson offices (for systemic issues)
+      4. Local oversight bodies: city council, continuum of care boards, ombudsperson offices (for systemic issues)
     </div>
 
     <div class="term-block">
-      <span class="term-label">Peer advocacy — speaking up for someone else</span>
-      Sometimes the most powerful advocacy is helping someone else describe what happened to them, especially if they're in crisis. You can ask: "What happened, exactly, and when?" "Did anyone explain why?" "What would you want to happen now?" — then help turn those answers into the specific, factual format above.
+      <span class="term-label">Peer advocacy: speaking up for someone else</span>
+      Sometimes the most powerful advocacy is helping someone else describe what happened to them, especially if they're in crisis. You can ask: "What happened, exactly, and when?" "Did anyone explain why?" "What would you want to happen now?", then help turn those answers into the specific, factual format above.
     </div>
 
     <div class="term-block">
       <span class="term-label">A note on being asked to share, rather than asking for help</span>
-      Sometimes you're not the one raising a complaint — you're the one being invited to speak, share your story, or "represent" lived experience for someone else's program, panel, or campaign. That's a different situation, but the same advocacy skill applies: you can ask what's actually being offered in return — payment, real input into decisions, credit — before saying yes. Being included and being valued aren't always the same thing, and you're allowed to ask which one you're being offered.
+      Sometimes you're not the one raising a complaint. You're the one being invited to speak, share your story, or "represent" lived experience for someone else's program, panel, or campaign. That's a different situation, but the same advocacy skill applies: you can ask what's actually being offered in return (payment, real input into decisions, credit) before saying yes. Being included and being valued aren't always the same thing, and you're allowed to ask which one you're being offered.
     </div>
   </div>
 
   <div class="quiz" aria-label="Section 4 check-in">
     <div class="quiz-header"><h3>Quick check-in</h3></div>
-    <p class="quiz-sub">Not a test — just a chance to notice what shifted.</p>
+    <p class="quiz-sub">Not a test, just a chance to notice what shifted.</p>
 
     <div class="quiz-q" data-correct="b">
       <p class="qtext">1. Which complaint is most likely to be taken seriously by a decision-maker?</p>
@@ -1184,7 +1317,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
     </div>
 
     <div class="quiz-q" data-correct="a">
-      <p class="qtext">2. True or False: Federally funded shelters are required to have a formal complaint process.</p>
+      <p class="qtext">2. True or False: Programs funded by HUD homeless grants must use a formal process before ending someone's assistance.</p>
       <div class="opts">
         <label><input type="radio" name="q4-2" value="a"> True</label>
         <label><input type="radio" name="q4-2"> False</label>
@@ -1202,7 +1335,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
       </div>
       <div class="case-lens">
         <span class="label">Reading it through advocacy language</span>
-        Aisha's advocate helped her write: "On four occasions between [dates], I was present and next in line at intake but was passed over for individuals who arrived after me, with no explanation given." This version was specific enough that the shelter's director investigated — something "it's unfair" alone hadn't prompted.
+        Aisha's advocate helped her write: "On four occasions between [dates], I was present and next in line at intake but was passed over for individuals who arrived after me, with no explanation given." This version was specific enough that the shelter's director investigated, something "it's unfair" alone hadn't prompted.
       </div>
     </div>
   </div>
@@ -1215,7 +1348,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
   <p class="felt-line">I needed words that travel.</p>
 
   <div class="body-copy">
-    <p>Everything in this course — the language, the lens, the advocacy tools — already exists because people with lived experience built it, fought for it, and handed it forward. You're stepping into a lineage, not starting from zero.</p>
+    <p>Everything in this course (the language, the lens, the advocacy tools) already exists because people with lived experience built it, fought for it, and handed it forward. You're stepping into a lineage, not starting from zero.</p>
 
     <div class="term-block">
       <span class="term-label">Continuums of Care (CoCs)</span>
@@ -1236,15 +1369,15 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
 
     <div class="callout-box">
       <h3>One person's account matters more than it might feel like it does</h3>
-      <p style="margin:0;">Patterns are what move policy — and patterns are made of individual accounts like yours. The incident you name, the complaint you file, the testimony you give: these aren't isolated. They join a body of evidence that others are also building, often without knowing about each other yet.</p>
+      <p style="margin:0;">Patterns are what move policy, and patterns are made of individual accounts like yours. The incident you name, the complaint you file, the testimony you give: these aren't isolated. They join a body of evidence that others are also building, often without knowing about each other yet.</p>
     </div>
 
-    <p style="font-style:italic; font-family:'Lora',serif; font-size:1.2rem; color:#4A4032; margin-top:2rem;">You didn't need this course to know that something was wrong. You needed it, maybe, to find words that travel — words that work in a grievance form, a public comment, a coalition meeting. Those words don't replace what you already knew. They just give it somewhere to go.</p>
+    <p style="font-style:italic; font-family:'Lora',serif; font-size:1.2rem; color:#4A4032; margin-top:2rem;">You didn't need this course to know that something was wrong. You needed it, maybe, to find words that travel: words that work in a grievance form, a public comment, a coalition meeting. Those words don't replace what you already knew. They just give it somewhere to go.</p>
   </div>
 
   <div class="quiz" aria-label="Section 5 check-in">
     <div class="quiz-header"><h3>Quick check-in</h3></div>
-    <p class="quiz-sub">Not a test — just a chance to notice what shifted.</p>
+    <p class="quiz-sub">Not a test, just a chance to notice what shifted.</p>
 
     <div class="quiz-q" data-correct="b">
       <p class="qtext">1. Continuums of Care (CoCs) are:</p>
@@ -1280,7 +1413,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
       <div class="progress-bar-fill" id="progress-fill"></div>
     </div>
     <p class="progress-note">
-      <span class="locked-msg">Keep going — you need 80% to unlock your certificate. You can retry any question above.</span>
+      <span class="locked-msg">Keep going. You need 80% to unlock your certificate. You can retry any question above.</span>
       <span class="passed-msg">You've passed! Enter your name below to generate your certificate.</span>
     </p>
   </div>
@@ -1294,8 +1427,8 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
 </section>
 
 <footer>
-  <p>Lived Experience to Effective Advocacy — free for anyone with lived experience of homelessness.</p>
-  <p>&#169; 2026 Amanda J. Richer. All rights reserved. This course may not be reproduced, sold, or altered without written permission. Individuals are welcome to use it for their own learning and to share the link freely.</p>
+  <p>Lived Experience to Effective Advocacy. Free for everyone.</p>
+  <p>Case studies and practice scenarios are composites, not real people. &#169; 2026 Amanda J. Richer. All rights reserved. This course may not be reproduced, sold, or altered without written permission. Individuals are welcome to use it for their own learning and to share the link freely.</p>
 </footer>
 
 </main>

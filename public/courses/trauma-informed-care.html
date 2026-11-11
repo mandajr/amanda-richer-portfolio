@@ -816,8 +816,140 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
   .progress-tracker.passed .locked-msg { display: none; }
   .progress-tracker:not(.passed) .passed-msg { display: none; }
 </style>
+<!--RBP-VISUAL-START-->
+<style>
+/* === RBP VISUAL SYSTEM v1 — generated, do not hand-edit === */
+/* Tier accent, set by body[data-tier] */
+body { --tier: var(--sage); }
+body[data-tier="intermediate"] { --tier: var(--terracotta-soft); }
+body[data-tier="expert"] { --tier: var(--terracotta); }
+body[data-tier="free"] { --tier: var(--sage); }
+
+/* ---------- Cover / hero ---------- */
+.hero { position: relative; }
+.hero::before {
+  content: ""; display: block; width: 54px; height: 5px; border-radius: 999px;
+  background: var(--tier); margin-bottom: 1.4rem;
+}
+.hero-emblem { display: block; width: 66px; height: 66px; margin-bottom: 1.2rem; color: var(--tier); }
+.hero-emblem svg { display: block; width: 100%; height: 100%; }
+
+/* ---------- Chapter chips + section ornament ---------- */
+section.chapter { position: relative; }
+section.chapter::before {
+  content: ""; position: absolute; top: -6px; left: 50%; transform: translateX(-50%) rotate(45deg);
+  width: 9px; height: 9px; background: var(--paper); border: 1.5px solid var(--line);
+}
+section.chapter > .chapter-num {
+  position: relative; padding-left: 2.8rem; min-height: 2.1rem;
+  display: flex; align-items: center; margin-bottom: 0.5rem;
+}
+section.chapter > .chapter-num::before {
+  content: ""; position: absolute; left: 0; top: 50%; transform: translateY(-50%);
+  width: 2.1rem; height: 2.1rem; border-radius: 50%; border: 1.5px solid var(--sage);
+  background: var(--sage-bg) center no-repeat; background-size: 1.2rem 1.2rem;
+}
+#s1 > .chapter-num::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235C6B4F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='11' cy='11' r='6'/><line x1='20' y1='20' x2='15.5' y2='15.5'/></svg>"); }
+#s2 > .chapter-num::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235C6B4F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='9' cy='12' r='6'/><circle cx='15' cy='12' r='6'/></svg>"); }
+#s3 > .chapter-num::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235C6B4F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M4 10v4l11 4V6z'/><path d='M15 9a3 3 0 0 1 0 6'/></svg>"); }
+#s4 > .chapter-num::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235C6B4F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='9' cy='8' r='3'/><path d='M3 20v-1a5 5 0 0 1 10 0v1'/><path d='M16 6.5a3 3 0 0 1 0 5.5'/><path d='M17 14.5a5 5 0 0 1 4 4.5v1'/></svg>"); }
+#s5 > .chapter-num::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235C6B4F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M7 3h7l4 4v14H7z'/><line x1='10' y1='7' x2='12' y2='7'/><line x1='10' y1='11' x2='16' y2='11'/><line x1='10' y1='15' x2='16' y2='15'/></svg>"); }
+#s6 > .chapter-num::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235C6B4F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M12 21v-8'/><path d='M12 13c0-3 2.5-5 6-5 0 3-2.5 5-6 5z'/><path d='M12 15c0-2.5-2-4.5-5-4.5 0 2.5 2 4.5 5 4.5z'/></svg>"); }
+#s7 > .chapter-num::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235C6B4F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M4 20h4v-4h4v-4h4v-4h4'/></svg>"); }
+#s8 > .chapter-num::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235C6B4F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M12 4l2.2 4.6 5 .7-3.6 3.5.9 5L12 19.4 7.5 21.8l.9-5L4.8 9.3l5-.7z'/></svg>"); }
+
+/* ---------- term-block: a "definition" marker ---------- */
+.term-block {
+  position: relative;
+  background: linear-gradient(90deg, rgba(168,64,31,0.06), rgba(168,64,31,0) 62%);
+  border-radius: 0 8px 8px 0;
+  padding: 0.55rem 1rem 0.6rem 1.25rem;
+}
+.term-block .term-label { position: relative; padding-left: 1.7rem; }
+.term-block .term-label::before {
+  content: ""; position: absolute; left: 0; top: 0.16em; width: 1.2rem; height: 1.2rem;
+  background: center/contain no-repeat url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23A8401F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M6 3h12v18l-6-4-6 4z'/></svg>");
+}
+
+/* ---------- callout-box: a "key idea" ---------- */
+.callout-box { position: relative; border-top: 3px solid var(--terracotta-soft); }
+.callout-box h3 { position: relative; padding-left: 2rem; }
+.callout-box h3::before {
+  content: ""; position: absolute; left: 0; top: 0.02em; width: 1.5rem; height: 1.5rem;
+  background: center/contain no-repeat url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C75A36' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M9 18h6'/><path d='M10 21h4'/><path d='M12 3a6 6 0 0 0-4 10c.7.7 1 1.4 1 2h6c0-.6.3-1.3 1-2a6 6 0 0 0-4-10z'/></svg>");
+}
+
+/* ---------- quiz: header icon + accessible feedback states ---------- */
+.quiz-header h3 { position: relative; padding-left: 2rem; }
+.quiz-header h3::before {
+  content: ""; position: absolute; left: 0; top: 0.02em; width: 1.5rem; height: 1.5rem;
+  background: center/contain no-repeat url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235C6B4F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M9 4h6v3H9z'/><path d='M9 5H6v15h12V5h-3'/><path d='M8.5 13l2 2 4-4'/></svg>");
+}
+.quiz-q .feedback.show { position: relative; padding-left: 2.3rem; }
+.quiz-q .feedback::before {
+  content: ""; position: absolute; left: 0.7rem; top: 0.55rem; width: 1.2rem; height: 1.2rem;
+  background: center/contain no-repeat;
+}
+.quiz-q .feedback.correct::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2333502B' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='12' r='9'/><path d='M8 12l3 3 5-5'/></svg>"); }
+.quiz-q .feedback.incorrect::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%237A2E16' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'><path d='M20 12a8 8 0 1 1-2.3-5.6'/><path d='M20 4v4h-4'/></svg>"); }
+
+/* ---------- case (Practice scenario): step-into-a-situation ---------- */
+.case { position: relative; }
+.case-title { position: relative; padding-left: 3rem; }
+.case-title::before {
+  content: ""; position: absolute; left: 1.5rem; top: 50%; transform: translateY(-50%);
+  width: 1.35rem; height: 1.35rem; background: center/contain no-repeat;
+  background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FAF6EE' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7z'/><circle cx='12' cy='12' r='3'/></svg>");
+}
+.case-situation .label, .case-lens .label { position: relative; padding-left: 1.6rem; }
+.case-situation .label::before, .case-lens .label::before {
+  content: ""; position: absolute; left: 0; top: 0.05em; width: 1.15rem; height: 1.15rem;
+  background: center/contain no-repeat;
+}
+.case-situation .label::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235C6B4F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z'/><circle cx='12' cy='10' r='2.5'/></svg>"); }
+.case-lens .label::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23A8401F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7z'/><circle cx='12' cy='12' r='3'/></svg>"); }
+
+/* ---------- Certificate progress + completion state ---------- */
+.progress-bar-fill { background: linear-gradient(90deg, var(--sage), #6f8062); }
+.progress-tracker.passed { border-color: var(--sage); background: var(--sage-bg); }
+.progress-tracker.passed .passed-msg { position: relative; padding-left: 2rem; color: #33502B; font-weight: 700; }
+.progress-tracker.passed .passed-msg::before {
+  content: ""; position: absolute; left: 0; top: -0.05em; width: 1.5rem; height: 1.5rem;
+  background: center/contain no-repeat url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2333502B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='9' r='5'/><path d='M9.7 12.5l-1.7 8.5 4-2 4 2-1.7-8.5'/><path d='M10 9l1.5 1.5 3-3'/></svg>");
+}
+
+/* ---------- Optional explanatory diagram component ---------- */
+.diagram-figure {
+  margin: 2rem 0; padding: 1.4rem 1.5rem; background: var(--paper-raised);
+  border: 1px solid var(--line); border-radius: 12px;
+}
+.diagram-figure figcaption {
+  font-family: 'Lora', serif; font-weight: 600; color: var(--ink);
+  font-size: 1.05rem; margin-bottom: 1rem;
+}
+.flow-step { display: flex; align-items: flex-start; gap: 0.9rem; padding: 0.35rem 0; }
+.flow-step .n {
+  flex-shrink: 0; width: 1.9rem; height: 1.9rem; border-radius: 50%;
+  background: var(--tier); color: var(--paper); font-family: 'Atkinson Hyperlegible', sans-serif;
+  font-weight: 700; display: flex; align-items: center; justify-content: center; font-size: 0.95rem;
+}
+.flow-step .t { padding-top: 0.15rem; }
+.flow-arm { width: 1.9rem; display: flex; justify-content: center; color: var(--line); line-height: 1; }
+
+/* ---------- Print + motion ---------- */
+@media print {
+  .hero-emblem, .hero::before, section.chapter::before { display: none !important; }
+  .term-block { background: none !important; }
+  .diagram-figure { break-inside: avoid; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .progress-bar-fill { transition: none; }
+}
+/* === END RBP VISUAL SYSTEM === */
+</style>
+<!--RBP-VISUAL-END-->
 </head>
-<body>
+<body data-tier="free">
 
 <a href="#main" class="skip-link">Skip to course content</a>
 
@@ -827,18 +959,19 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
 </div>
 
 <header class="hero">
+  <div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="29.5" stroke-opacity="0.3"/><circle cx="32" cy="32" r="25"/><line x1="11" y1="33.1" x2="7" y2="33.3"/><line x1="16.4" y1="17.9" x2="13.4" y2="15.3"/><line x1="30.9" y1="11" x2="30.7" y2="7"/><line x1="46.1" y1="16.4" x2="48.7" y2="13.4"/><line x1="53" y1="30.9" x2="57" y2="30.7"/><line x1="47.6" y1="46.1" x2="50.6" y2="48.7"/><line x1="33.1" y1="53" x2="33.3" y2="57"/><line x1="17.9" y1="47.6" x2="15.3" y2="50.6"/><circle cx="32" cy="32" r="8.5"/></svg></div>
   <p class="eyebrow">A free course</p>
   <h1>Trauma-Informed Care, In Everyday Life</h1>
-  <p class="hero-lede">Trauma-informed care isn't a specialized clinical skill locked behind a degree. It's a practice — and you likely already use parts of it with people you love. This course gives you the rest of the language and tools.</p>
-  <span class="free-badge">Free for anyone with lived experience</span>
+  <p class="hero-lede">Trauma-informed care isn't a specialized clinical skill locked behind a degree. It's a practice, and you likely already use parts of it with people you love. This course gives you the rest of the language and tools.</p>
+  <span class="free-badge">Free for everyone</span>
 </header>
 
 <nav class="toc" aria-label="Course sections">
   <ol>
     <li><a href="#s1"><span class="toc-num">1</span><span class="toc-title">What trauma actually does, not just what it is</span><span class="toc-arrow" aria-hidden="true">&#8594;</span></a></li>
-    <li><a href="#s2"><span class="toc-num">2</span><span class="toc-title">Trauma-informed isn't just clinical — it's how you already treat people you love</span><span class="toc-arrow" aria-hidden="true">&#8594;</span></a></li>
+    <li><a href="#s2"><span class="toc-num">2</span><span class="toc-title">Trauma-informed isn't just clinical: it's how you already treat people you love</span><span class="toc-arrow" aria-hidden="true">&#8594;</span></a></li>
     <li><a href="#s3"><span class="toc-num">3</span><span class="toc-title">Where good intentions still cause harm</span><span class="toc-arrow" aria-hidden="true">&#8594;</span></a></li>
-    <li><a href="#s4"><span class="toc-num">4</span><span class="toc-title">Practicing it — scripts and small shifts</span><span class="toc-arrow" aria-hidden="true">&#8594;</span></a></li>
+    <li><a href="#s4"><span class="toc-num">4</span><span class="toc-title">Practicing it: scripts and small shifts</span><span class="toc-arrow" aria-hidden="true">&#8594;</span></a></li>
     <li><a href="#s5"><span class="toc-num">5</span><span class="toc-title">You don't need a degree to do this well</span><span class="toc-arrow" aria-hidden="true">&#8594;</span></a></li>
   </ol>
 </nav>
@@ -852,14 +985,14 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
   <p class="felt-line">Why am I like this?</p>
 
   <div class="body-copy">
-    <p>Trauma gets talked about like it's an event in the past — something that happened, then ended. But trauma isn't really the event. It's what the event taught your body and brain to expect next.</p>
+    <p>Trauma gets talked about like it's an event in the past: something that happened, then ended. But trauma isn't only the event. It's also what the event taught your body and brain to expect next.</p>
 
     <div class="term-block">
       <span class="term-label">Trauma response</span>
-      Your nervous system's adaptation to danger — and adaptations don't switch off just because the danger passed. If shouting once meant violence was coming, your body may flinch at raised voices for years after, in situations that are actually safe. That's not brokenness. That's a system that learned its lesson well, in an environment where that lesson kept you alive.
+      Your nervous system's adaptation to danger, and adaptations don't switch off just because the danger passed. If shouting once meant violence was coming, your body may flinch at raised voices for years after, in situations that are actually safe. That's not brokenness. That's a system that learned its lesson well, in an environment where that lesson kept you alive.
     </div>
 
-    <p>This reframe matters because the behaviors people often call "difficult" — distrust, anger, shutting down, over-explaining, testing whether someone will leave — are usually trauma adaptations, not character flaws. A person who seems "too defensive" may simply have learned, correctly, that defenselessness was dangerous.</p>
+    <p>This reframe matters because the behaviors people often call "difficult" (distrust, anger, shutting down, over-explaining, testing whether someone will leave) are usually trauma adaptations, not character flaws. A person who seems "too defensive" may simply have learned, correctly, that defenselessness was dangerous.</p>
 
     <div class="term-block">
       <span class="term-label">Hypervigilance</span>
@@ -874,7 +1007,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
 
   <div class="quiz" aria-label="Section 1 check-in">
     <div class="quiz-header"><h3>Quick check-in</h3></div>
-    <p class="quiz-sub">Not a test — just a chance to notice what shifted.</p>
+    <p class="quiz-sub">Not a test, just a chance to notice what shifted.</p>
 
     <div class="quiz-q" data-correct="b">
       <p class="qtext">1. A trauma response is best understood as:</p>
@@ -887,7 +1020,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
     </div>
 
     <div class="quiz-q" data-correct="b">
-      <p class="qtext">2. Hypervigilance — staying alert to threat that isn't currently present — is:</p>
+      <p class="qtext">2. Hypervigilance (staying alert to threat that isn't currently present) is:</p>
       <div class="opts">
         <label><input type="radio" name="q1-2"> Paranoia that needs to be corrected</label>
         <label><input type="radio" name="q1-2" value="b"> A system still running a once-necessary program</label>
@@ -906,7 +1039,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
       </div>
       <div class="case-lens">
         <span class="label">Reading it through a trauma-informed lens</span>
-        James survived an assault that began with someone approaching from behind. His reaction isn't paranoia in the dismissive sense — it's a precise, learned response to a real, specific danger he once faced. Naming it as a trauma adaptation, rather than a personality flaw, changes the next move: approach from where he can see you, and tell him before you're near him. That's not coddling. That's working with the system he actually has.
+        James survived an assault that began with someone approaching from behind. His reaction isn't paranoia in the dismissive sense. It's a precise, learned response to a real, specific danger he once faced. Naming it as a trauma adaptation, rather than a personality flaw, changes the next move: approach from where he can see you, and tell him before you're near him. That's not coddling. That's working with the system he actually has.
       </div>
     </div>
   </div>
@@ -915,11 +1048,11 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
 <!-- SECTION 2 -->
 <section class="chapter" id="s2" aria-labelledby="s2-h">
   <p class="chapter-num">Section Two</p>
-  <h2 id="s2-h">Trauma-informed isn't just clinical — it's how you already treat people you love</h2>
-  <p class="felt-line">I already know how to do this — I just didn't know it had a name.</p>
+  <h2 id="s2-h">Trauma-informed isn't just clinical: it's how you already treat people you love</h2>
+  <p class="felt-line">I already know how to do this, I just didn't know it had a name.</p>
 
   <div class="body-copy">
-    <p>Trauma-informed care sounds like something only professionals do in clinical settings. It isn't. The core principles — safety, choice, trust, collaboration — are things you likely already practice with people you care about, even if you've never used those words.</p>
+    <p>Trauma-informed care sounds like something only professionals do in clinical settings. It isn't. Four of its core principles (safety, choice, trust, collaboration) are things you likely already practice with people you care about, even if you've never used those words. SAMHSA, the federal agency that set out this approach, names six. The other two are peer support, and attention to cultural, historical, and gender issues.</p>
 
     <div class="term-block">
       <span class="term-label">Safety</span>
@@ -943,16 +1076,16 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
 
     <div class="callout-box">
       <h3>The shift this course asks for</h3>
-      <p style="margin:0;">It isn't learning brand-new behavior. It's recognizing the behavior you already have — with a partner, a child, a friend having a hard week — and extending the same respect to people in crisis you don't personally know, including yourself.</p>
+      <p style="margin:0;">It isn't learning brand-new behavior. It's recognizing the behavior you already have (with a partner, a child, a friend having a hard week) and extending the same respect to people in crisis you don't personally know, including yourself.</p>
     </div>
   </div>
 
   <div class="quiz" aria-label="Section 2 check-in">
     <div class="quiz-header"><h3>Quick check-in</h3></div>
-    <p class="quiz-sub">Not a test — just a chance to notice what shifted.</p>
+    <p class="quiz-sub">Not a test, just a chance to notice what shifted.</p>
 
     <div class="quiz-q" data-correct="b">
-      <p class="qtext">1. Trauma-informed care's core principles (safety, choice, trust, collaboration) are:</p>
+      <p class="qtext">1. Four of trauma-informed care's core principles (safety, choice, trust, collaboration) are:</p>
       <div class="opts">
         <label><input type="radio" name="q2-1"> Only relevant in clinical/professional settings</label>
         <label><input type="radio" name="q2-1" value="b"> Things many people already practice in everyday relationships, often without naming them</label>
@@ -981,7 +1114,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
       </div>
       <div class="case-lens">
         <span class="label">Reading it through a trauma-informed lens</span>
-        Lena already had the exact tool she needed — she'd just never connected it to "trauma-informed care." The same question ("do you want me to help with this, or just be here while you feel it?") that worked with her son would have worked with the shelter guest too. The skill wasn't missing. The connection between settings was.
+        Lena already had the exact tool she needed. She'd just never connected it to "trauma-informed care." The same question ("do you want me to help with this, or just be here while you feel it?") that worked with her son would have worked with the shelter guest too. The skill wasn't missing. The connection between settings was.
       </div>
     </div>
   </div>
@@ -994,7 +1127,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
   <p class="felt-line">I was trying to help.</p>
 
   <div class="body-copy">
-    <p>Most harm in caregiving and advocacy isn't malicious — it comes from people who care, acting on instinct instead of trauma-informed practice. Good intentions don't cancel out impact.</p>
+    <p>Most harm in caregiving and advocacy isn't malicious. It comes from people who care, acting on instinct instead of trauma-informed practice. Good intentions don't cancel out impact.</p>
 
     <div class="term-block">
       <span class="term-label">Pushing someone to "just talk about it"</span>
@@ -1008,7 +1141,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
 
     <div class="term-block">
       <span class="term-label">Surprise touch</span>
-      A hand on the shoulder, a hug initiated without asking, can trigger a flight-or-fight response even from someone who'd have welcomed it if asked first. The harm isn't in the touch; it's in the lack of warning.
+      A hand on the shoulder, a hug initiated without asking, can trigger a fight-or-flight response even from someone who'd have welcomed it if asked first. The harm isn't in the touch; it's in the lack of warning.
     </div>
 
     <div class="term-block">
@@ -1024,7 +1157,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
 
   <div class="quiz" aria-label="Section 3 check-in">
     <div class="quiz-header"><h3>Quick check-in</h3></div>
-    <p class="quiz-sub">Not a test — just a chance to notice what shifted.</p>
+    <p class="quiz-sub">Not a test, just a chance to notice what shifted.</p>
 
     <div class="quiz-q" data-correct="b">
       <p class="qtext">1. Forcing someone to discuss a traumatic experience before they're ready:</p>
@@ -1056,7 +1189,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
       </div>
       <div class="case-lens">
         <span class="label">Reading it through a trauma-informed lens</span>
-        The case manager's intention was real comfort. The impact was a body that read sudden touch as a threat regardless of intent. A simple "would it help if I gave you a hug, or would you rather I just sit with you?" would have offered the same comfort with the person's consent built in — turning a moment of good intention into one of actual safety.
+        The case manager's intention was real comfort. The impact was a body that read sudden touch as a threat regardless of intent. A simple "would it help if I gave you a hug, or would you rather I just sit with you?" would have offered the same comfort with the person's consent built in, turning a moment of good intention into one of actual safety.
       </div>
     </div>
   </div>
@@ -1065,11 +1198,11 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
 <!-- SECTION 4 -->
 <section class="chapter" id="s4" aria-labelledby="s4-h">
   <p class="chapter-num">Section Four</p>
-  <h2 id="s4-h">Practicing it — scripts and small shifts</h2>
+  <h2 id="s4-h">Practicing it: scripts and small shifts</h2>
   <p class="felt-line">I don't know what to say.</p>
 
   <div class="body-copy">
-    <p>Trauma-informed language doesn't require perfect wording — it requires a few reliable patterns you can return to under pressure.</p>
+    <p>Trauma-informed language doesn't require perfect wording. It requires a few reliable patterns you can return to under pressure.</p>
 
     <div class="callout-box">
       <h3>Offering choice instead of control</h3>
@@ -1080,13 +1213,13 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
     <div class="callout-box">
       <h3>Naming what you're about to do, before you do it</h3>
       <p><strong>Instead of:</strong> (silently touching someone's arm)</p>
-      <p style="margin:0;"><strong>Try:</strong> "I'm going to touch your arm gently, okay?" — then waiting for a response.</p>
+      <p style="margin:0;"><strong>Try:</strong> "I'm going to touch your arm gently, okay?", then waiting for a response.</p>
     </div>
 
     <div class="callout-box">
       <h3>Checking readiness instead of assuming it</h3>
       <p><strong>Instead of:</strong> "Tell me what happened."</p>
-      <p style="margin:0;"><strong>Try:</strong> "You can tell me as much or as little as you want — there's no rush."</p>
+      <p style="margin:0;"><strong>Try:</strong> "You can tell me as much or as little as you want. There's no rush."</p>
     </div>
 
     <div class="callout-box">
@@ -1097,7 +1230,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
 
     <div class="term-block">
       <span class="term-label">Accommodations as choice, not exception</span>
-      The same "offering choice instead of control" principle applies to your own participation, too. If in-person meetings, rigid scheduling, or inaccessible materials make it hard for you to take part in advocacy or support work, asking for a remote option, flexible timing, or accessible formats isn't a special favor — it's the same reasonable choice-offering this section already covers, just applied to you instead of someone else.
+      The same "offering choice instead of control" principle applies to your own participation, too. If in-person meetings, rigid scheduling, or inaccessible materials make it hard for you to take part in advocacy or support work, asking for a remote option, flexible timing, or accessible formats isn't a special favor. It's the same reasonable choice-offering this section already covers, just applied to you instead of someone else.
     </div>
 
     <p>These same scripts work whether you're advocating for yourself in a tense intake conversation, supporting a peer in crisis, or just navigating a hard moment with someone you love.</p>
@@ -1105,7 +1238,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
 
   <div class="quiz" aria-label="Section 4 check-in">
     <div class="quiz-header"><h3>Quick check-in</h3></div>
-    <p class="quiz-sub">Not a test — just a chance to notice what shifted.</p>
+    <p class="quiz-sub">Not a test, just a chance to notice what shifted.</p>
 
     <div class="quiz-q" data-correct="b">
       <p class="qtext">1. Which approach offers choice instead of control?</p>
@@ -1136,7 +1269,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
       </div>
       <div class="case-lens">
         <span class="label">Reading it through a trauma-informed lens</span>
-        Instead, she said: "I hear you, this is frustrating, and I want to help fix it. What would help most right now?" His volume dropped almost immediately — not because he was threatened into compliance, but because he was offered something ultimatums never give: actual collaboration.
+        Instead, she said: "I hear you, this is frustrating, and I want to help fix it. What would help most right now?" His volume dropped almost immediately, not because he was threatened into compliance, but because he was offered something ultimatums never give: actual collaboration.
       </div>
     </div>
   </div>
@@ -1149,19 +1282,19 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
   <p class="felt-line">Does my experience count for anything here?</p>
 
   <div class="body-copy">
-    <p>Trauma-informed care is often presented as specialized clinical knowledge, gated behind degrees and certifications. The principles themselves — safety, choice, trust, collaboration — are not secret professional knowledge. They're attentiveness, and lived experience often builds exactly that kind of attentiveness better than a classroom does.</p>
+    <p>Trauma-informed care is often presented as specialized clinical knowledge, gated behind degrees and certifications. The principles themselves (safety, choice, trust, collaboration) are not secret professional knowledge. They're attentiveness, and lived experience often builds exactly that kind of attentiveness better than a classroom does.</p>
 
-    <p>If you've survived trauma yourself, you likely already have an instinct for what helps and what harms that no textbook can fully replicate — because you've felt both from the inside. That doesn't replace clinical training where it's genuinely needed, but it does mean you bring something to this work that credentials alone don't provide.</p>
+    <p>If you've survived trauma yourself, you likely already have an instinct for what helps and what harms that no textbook can fully replicate, because you've felt both from the inside. That doesn't replace clinical training where it's genuinely needed, but it does mean you bring something to this work that credentials alone don't provide.</p>
 
     <div class="callout-box">
       <h3>A closing thought</h3>
-      <p style="margin:0;">Practicing trauma-informed care isn't about becoming a different, more "professional" version of yourself. It's about noticing the care you already know how to give, and trusting it enough to use it deliberately — for others, and for yourself.</p>
+      <p style="margin:0;">Practicing trauma-informed care isn't about becoming a different, more "professional" version of yourself. It's about noticing the care you already know how to give, and trusting it enough to use it deliberately, for others, and for yourself.</p>
     </div>
   </div>
 
   <div class="quiz" aria-label="Section 5 check-in">
     <div class="quiz-header"><h3>Quick check-in</h3></div>
-    <p class="quiz-sub">Not a test — just a chance to notice what shifted.</p>
+    <p class="quiz-sub">Not a test, just a chance to notice what shifted.</p>
 
     <div class="quiz-q" data-correct="b">
       <p class="qtext">1. Lived experience of trauma:</p>
@@ -1188,7 +1321,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
       <div class="progress-bar-fill" id="progress-fill"></div>
     </div>
     <p class="progress-note">
-      <span class="locked-msg">Keep going — you need 80% to unlock your certificate. You can retry any question above.</span>
+      <span class="locked-msg">Keep going. You need 80% to unlock your certificate. You can retry any question above.</span>
       <span class="passed-msg">You've passed! Enter your name below to generate your certificate.</span>
     </p>
   </div>
@@ -1202,8 +1335,8 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
 </section>
 
 <footer>
-  <p>Trauma-Informed Care, In Everyday Life — free for anyone with lived experience of homelessness.</p>
-  <p>&#169; 2026 Amanda J. Richer. All rights reserved. This course may not be reproduced, sold, or altered without written permission. Individuals are welcome to use it for their own learning and to share the link freely.</p>
+  <p>Trauma-Informed Care, In Everyday Life. Free for everyone.</p>
+  <p>Case studies and practice scenarios are composites, not real people. &#169; 2026 Amanda J. Richer. All rights reserved. This course may not be reproduced, sold, or altered without written permission. Individuals are welcome to use it for their own learning and to share the link freely.</p>
 </footer>
 
 </main>

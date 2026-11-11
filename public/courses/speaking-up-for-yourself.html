@@ -816,8 +816,140 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
   .progress-tracker.passed .locked-msg { display: none; }
   .progress-tracker:not(.passed) .passed-msg { display: none; }
 </style>
+<!--RBP-VISUAL-START-->
+<style>
+/* === RBP VISUAL SYSTEM v1 — generated, do not hand-edit === */
+/* Tier accent, set by body[data-tier] */
+body { --tier: var(--sage); }
+body[data-tier="intermediate"] { --tier: var(--terracotta-soft); }
+body[data-tier="expert"] { --tier: var(--terracotta); }
+body[data-tier="free"] { --tier: var(--sage); }
+
+/* ---------- Cover / hero ---------- */
+.hero { position: relative; }
+.hero::before {
+  content: ""; display: block; width: 54px; height: 5px; border-radius: 999px;
+  background: var(--tier); margin-bottom: 1.4rem;
+}
+.hero-emblem { display: block; width: 66px; height: 66px; margin-bottom: 1.2rem; color: var(--tier); }
+.hero-emblem svg { display: block; width: 100%; height: 100%; }
+
+/* ---------- Chapter chips + section ornament ---------- */
+section.chapter { position: relative; }
+section.chapter::before {
+  content: ""; position: absolute; top: -6px; left: 50%; transform: translateX(-50%) rotate(45deg);
+  width: 9px; height: 9px; background: var(--paper); border: 1.5px solid var(--line);
+}
+section.chapter > .chapter-num {
+  position: relative; padding-left: 2.8rem; min-height: 2.1rem;
+  display: flex; align-items: center; margin-bottom: 0.5rem;
+}
+section.chapter > .chapter-num::before {
+  content: ""; position: absolute; left: 0; top: 50%; transform: translateY(-50%);
+  width: 2.1rem; height: 2.1rem; border-radius: 50%; border: 1.5px solid var(--sage);
+  background: var(--sage-bg) center no-repeat; background-size: 1.2rem 1.2rem;
+}
+#s1 > .chapter-num::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235C6B4F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='11' cy='11' r='6'/><line x1='20' y1='20' x2='15.5' y2='15.5'/></svg>"); }
+#s2 > .chapter-num::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235C6B4F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='9' cy='12' r='6'/><circle cx='15' cy='12' r='6'/></svg>"); }
+#s3 > .chapter-num::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235C6B4F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M4 10v4l11 4V6z'/><path d='M15 9a3 3 0 0 1 0 6'/></svg>"); }
+#s4 > .chapter-num::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235C6B4F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='9' cy='8' r='3'/><path d='M3 20v-1a5 5 0 0 1 10 0v1'/><path d='M16 6.5a3 3 0 0 1 0 5.5'/><path d='M17 14.5a5 5 0 0 1 4 4.5v1'/></svg>"); }
+#s5 > .chapter-num::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235C6B4F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M7 3h7l4 4v14H7z'/><line x1='10' y1='7' x2='12' y2='7'/><line x1='10' y1='11' x2='16' y2='11'/><line x1='10' y1='15' x2='16' y2='15'/></svg>"); }
+#s6 > .chapter-num::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235C6B4F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M12 21v-8'/><path d='M12 13c0-3 2.5-5 6-5 0 3-2.5 5-6 5z'/><path d='M12 15c0-2.5-2-4.5-5-4.5 0 2.5 2 4.5 5 4.5z'/></svg>"); }
+#s7 > .chapter-num::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235C6B4F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M4 20h4v-4h4v-4h4v-4h4'/></svg>"); }
+#s8 > .chapter-num::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235C6B4F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M12 4l2.2 4.6 5 .7-3.6 3.5.9 5L12 19.4 7.5 21.8l.9-5L4.8 9.3l5-.7z'/></svg>"); }
+
+/* ---------- term-block: a "definition" marker ---------- */
+.term-block {
+  position: relative;
+  background: linear-gradient(90deg, rgba(168,64,31,0.06), rgba(168,64,31,0) 62%);
+  border-radius: 0 8px 8px 0;
+  padding: 0.55rem 1rem 0.6rem 1.25rem;
+}
+.term-block .term-label { position: relative; padding-left: 1.7rem; }
+.term-block .term-label::before {
+  content: ""; position: absolute; left: 0; top: 0.16em; width: 1.2rem; height: 1.2rem;
+  background: center/contain no-repeat url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23A8401F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M6 3h12v18l-6-4-6 4z'/></svg>");
+}
+
+/* ---------- callout-box: a "key idea" ---------- */
+.callout-box { position: relative; border-top: 3px solid var(--terracotta-soft); }
+.callout-box h3 { position: relative; padding-left: 2rem; }
+.callout-box h3::before {
+  content: ""; position: absolute; left: 0; top: 0.02em; width: 1.5rem; height: 1.5rem;
+  background: center/contain no-repeat url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C75A36' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M9 18h6'/><path d='M10 21h4'/><path d='M12 3a6 6 0 0 0-4 10c.7.7 1 1.4 1 2h6c0-.6.3-1.3 1-2a6 6 0 0 0-4-10z'/></svg>");
+}
+
+/* ---------- quiz: header icon + accessible feedback states ---------- */
+.quiz-header h3 { position: relative; padding-left: 2rem; }
+.quiz-header h3::before {
+  content: ""; position: absolute; left: 0; top: 0.02em; width: 1.5rem; height: 1.5rem;
+  background: center/contain no-repeat url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235C6B4F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M9 4h6v3H9z'/><path d='M9 5H6v15h12V5h-3'/><path d='M8.5 13l2 2 4-4'/></svg>");
+}
+.quiz-q .feedback.show { position: relative; padding-left: 2.3rem; }
+.quiz-q .feedback::before {
+  content: ""; position: absolute; left: 0.7rem; top: 0.55rem; width: 1.2rem; height: 1.2rem;
+  background: center/contain no-repeat;
+}
+.quiz-q .feedback.correct::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2333502B' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='12' r='9'/><path d='M8 12l3 3 5-5'/></svg>"); }
+.quiz-q .feedback.incorrect::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%237A2E16' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'><path d='M20 12a8 8 0 1 1-2.3-5.6'/><path d='M20 4v4h-4'/></svg>"); }
+
+/* ---------- case (Practice scenario): step-into-a-situation ---------- */
+.case { position: relative; }
+.case-title { position: relative; padding-left: 3rem; }
+.case-title::before {
+  content: ""; position: absolute; left: 1.5rem; top: 50%; transform: translateY(-50%);
+  width: 1.35rem; height: 1.35rem; background: center/contain no-repeat;
+  background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FAF6EE' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7z'/><circle cx='12' cy='12' r='3'/></svg>");
+}
+.case-situation .label, .case-lens .label { position: relative; padding-left: 1.6rem; }
+.case-situation .label::before, .case-lens .label::before {
+  content: ""; position: absolute; left: 0; top: 0.05em; width: 1.15rem; height: 1.15rem;
+  background: center/contain no-repeat;
+}
+.case-situation .label::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235C6B4F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z'/><circle cx='12' cy='10' r='2.5'/></svg>"); }
+.case-lens .label::before { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23A8401F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7z'/><circle cx='12' cy='12' r='3'/></svg>"); }
+
+/* ---------- Certificate progress + completion state ---------- */
+.progress-bar-fill { background: linear-gradient(90deg, var(--sage), #6f8062); }
+.progress-tracker.passed { border-color: var(--sage); background: var(--sage-bg); }
+.progress-tracker.passed .passed-msg { position: relative; padding-left: 2rem; color: #33502B; font-weight: 700; }
+.progress-tracker.passed .passed-msg::before {
+  content: ""; position: absolute; left: 0; top: -0.05em; width: 1.5rem; height: 1.5rem;
+  background: center/contain no-repeat url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2333502B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='9' r='5'/><path d='M9.7 12.5l-1.7 8.5 4-2 4 2-1.7-8.5'/><path d='M10 9l1.5 1.5 3-3'/></svg>");
+}
+
+/* ---------- Optional explanatory diagram component ---------- */
+.diagram-figure {
+  margin: 2rem 0; padding: 1.4rem 1.5rem; background: var(--paper-raised);
+  border: 1px solid var(--line); border-radius: 12px;
+}
+.diagram-figure figcaption {
+  font-family: 'Lora', serif; font-weight: 600; color: var(--ink);
+  font-size: 1.05rem; margin-bottom: 1rem;
+}
+.flow-step { display: flex; align-items: flex-start; gap: 0.9rem; padding: 0.35rem 0; }
+.flow-step .n {
+  flex-shrink: 0; width: 1.9rem; height: 1.9rem; border-radius: 50%;
+  background: var(--tier); color: var(--paper); font-family: 'Atkinson Hyperlegible', sans-serif;
+  font-weight: 700; display: flex; align-items: center; justify-content: center; font-size: 0.95rem;
+}
+.flow-step .t { padding-top: 0.15rem; }
+.flow-arm { width: 1.9rem; display: flex; justify-content: center; color: var(--line); line-height: 1; }
+
+/* ---------- Print + motion ---------- */
+@media print {
+  .hero-emblem, .hero::before, section.chapter::before { display: none !important; }
+  .term-block { background: none !important; }
+  .diagram-figure { break-inside: avoid; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .progress-bar-fill { transition: none; }
+}
+/* === END RBP VISUAL SYSTEM === */
+</style>
+<!--RBP-VISUAL-END-->
 </head>
-<body>
+<body data-tier="free">
 <a href="#main" class="skip-link">Skip to course content</a>
 
 <div class="toolbar" role="region" aria-label="Accessibility controls">
@@ -826,10 +958,11 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
 </div>
 
 <header class="hero">
+  <div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="29.5" stroke-opacity="0.3"/><circle cx="32" cy="32" r="25"/><line x1="25.2" y1="51.9" x2="23.9" y2="55.6"/><line x1="17.7" y1="47.4" x2="15" y2="50.3"/><line x1="12.7" y1="40.2" x2="9" y2="41.8"/><line x1="11" y1="31.6" x2="7" y2="31.6"/><line x1="13" y1="23.1" x2="9.3" y2="21.4"/><line x1="18.2" y1="16.2" x2="15.6" y2="13.1"/><line x1="25.9" y1="11.9" x2="24.7" y2="8.1"/><line x1="34.6" y1="11.2" x2="35" y2="7.2"/><line x1="42.8" y1="14" x2="44.9" y2="10.6"/><line x1="49.2" y1="20" x2="52.5" y2="17.7"/><line x1="52.6" y1="28" x2="56.5" y2="27.2"/><line x1="52.5" y1="36.7" x2="56.4" y2="37.6"/><line x1="48.8" y1="44.6" x2="52" y2="47"/><line x1="42.2" y1="50.4" x2="44.1" y2="53.9"/><line x1="33.8" y1="52.9" x2="34.2" y2="56.9"/><path d="M32 23 L32 41 M25 30 L32 23 L39 30"/></svg></div>
   <p class="eyebrow">A free course</p>
   <h1>Speaking Up for Yourself, Without Fighting Your Own Body</h1>
   <p class="hero-lede">Self-advocacy isn't just about finding the right words. It's about working with what your nervous system does under stress, instead of treating it as something to push through.</p>
-  <span class="free-badge">Free for anyone with lived experience</span>
+  <span class="free-badge">Free for everyone</span>
 </header>
 
 <nav class="toc" aria-label="Course sections">
@@ -849,9 +982,9 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
   <p class="felt-line">I knew what I wanted to say. I just couldn't say it.</p>
 
   <div class="body-copy">
-    <p>Self-advocacy gets taught like it's purely a skill — find the right words, say them clearly, done. But under real stress, the obstacle often isn't <em>not knowing what to say</em>. It's that your body has already decided what to do before your mind gets a vote.</p>
+    <p>Self-advocacy gets taught like it's purely a skill: find the right words, say them clearly, done. But under real stress, the obstacle often isn't <em>not knowing what to say</em>. It's that your body has already decided what to do before your mind gets a vote.</p>
 
-    <p>When you feel threatened, dismissed, or cornered — even in a conversation that isn't physically dangerous — your nervous system can respond in a few automatic ways:</p>
+    <p>When you feel threatened, dismissed, or cornered, even in a conversation that isn't physically dangerous, your nervous system can respond in a few automatic ways:</p>
 
     <div class="term-block">
       <span class="term-label">Fight</span>
@@ -873,7 +1006,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
       Agreeing, apologizing, smoothing things over, saying "it's fine" when it isn't, just to make the tension stop.
     </div>
 
-    <p>None of these are failures of willpower. They're fast, automatic responses your body learned somewhere, often for good reason. The problem isn't that they exist — it's that they can take over <em>before</em> you get to choose what you actually want to say.</p>
+    <p>None of these are failures of willpower. They're fast, automatic responses your body learned somewhere, often for good reason. The problem isn't that they exist. It's that they can take over <em>before</em> you get to choose what you actually want to say.</p>
 
     <div class="callout-box">
       <h3>What trauma-informed self-advocacy actually means</h3>
@@ -883,7 +1016,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
 
   <div class="quiz" aria-label="Section 1 check-in">
     <div class="quiz-header"><h3>Quick check-in</h3></div>
-    <p class="quiz-sub">Not a test — just a chance to notice what shifted.</p>
+    <p class="quiz-sub">Not a test, just a chance to notice what shifted.</p>
 
     <div class="quiz-q" data-correct="b">
       <p class="qtext">1. Freezing, going blank, or losing your words during a stressful conversation is:</p>
@@ -915,7 +1048,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
       </div>
       <div class="case-lens">
         <span class="label">Reading it through this lens</span>
-        Tasha didn't fail to advocate for herself — she froze, a normal response to a sudden wall going up in a high-stakes conversation. Recognizing freeze as what happened (rather than "I'm bad at this") is what makes it possible to try a different, smaller move next time, instead of just feeling defeated.
+        Tasha didn't fail to advocate for herself. She froze, a normal response to a sudden wall going up in a high-stakes conversation. Recognizing freeze as what happened (rather than "I'm bad at this") is what makes it possible to try a different, smaller move next time, instead of just feeling defeated.
       </div>
     </div>
   </div>
@@ -937,7 +1070,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
 
     <div class="callout-box">
       <h3>Use a prepared phrase, not improvised words</h3>
-      <p style="margin:0;">Decide in advance on one sentence you can say in almost any hard moment — something like "I want to understand my options before I respond." Memorized phrases survive freeze better than improvised ones, because they don't require you to generate new words under stress.</p>
+      <p style="margin:0;">Decide in advance on one sentence you can say in almost any hard moment: something like "I want to understand my options before I respond." Memorized phrases survive freeze better than improvised ones, because they don't require you to generate new words under stress.</p>
     </div>
 
     <div class="callout-box">
@@ -952,7 +1085,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
 
     <div class="callout-box">
       <h3>Bring someone, when you can</h3>
-      <p style="margin:0;">A peer advocate or trusted person doesn't have to do your talking for you — just having them there can lower the threat response enough that fight/flight/freeze/fawn doesn't take over as fast.</p>
+      <p style="margin:0;">A peer advocate or trusted person doesn't have to do your talking for you. Just having them there can lower the threat response enough that fight/flight/freeze/fawn doesn't take over as fast.</p>
     </div>
 
     <p>None of these require you to be eloquent in the moment. They're designed for the moment you <em>can't</em> be.</p>
@@ -960,7 +1093,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
 
   <div class="quiz" aria-label="Section 2 check-in">
     <div class="quiz-header"><h3>Quick check-in</h3></div>
-    <p class="quiz-sub">Not a test — just a chance to notice what shifted.</p>
+    <p class="quiz-sub">Not a test, just a chance to notice what shifted.</p>
 
     <div class="quiz-q" data-correct="b">
       <p class="qtext">1. "Can you give me a minute to think about that?" is useful because:</p>
@@ -992,7 +1125,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
       </div>
       <div class="case-lens">
         <span class="label">Reading it through this lens</span>
-        Instead of forcing an answer, Devon said, "Can you send me that question in writing so I can answer it properly?" The staff member agreed. Devon answered clearly the next day, by email, once the immediate flood had passed — getting the same information across without needing to perform calm he didn't feel in the moment.
+        Instead of forcing an answer, Devon said, "Can you send me that question in writing so I can answer it properly?" The staff member agreed. Devon answered clearly the next day, by email, once the immediate flood had passed, getting the same information across without needing to perform calm he didn't feel in the moment.
       </div>
     </div>
   </div>
@@ -1005,11 +1138,11 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
   <p class="felt-line">I don't want to just survive conversations. I want to actually get what I need.</p>
 
   <div class="body-copy">
-    <p>In-the-moment tools help you get through a hard conversation. Ongoing self-advocacy is different — it's the practice of knowing what you need <em>before</em> you're in the room, so you're not building your case from scratch while stressed.</p>
+    <p>In-the-moment tools help you get through a hard conversation. Ongoing self-advocacy is different: it's the practice of knowing what you need <em>before</em> you're in the room, so you're not building your case from scratch while stressed.</p>
 
     <div class="term-block">
       <span class="term-label">Know your own patterns</span>
-      If you tend to fawn under pressure (agreeing just to end the tension), it helps to know that about yourself ahead of time — not as a flaw, but as information. You might tell a trusted advocate in advance: "If I start agreeing to everything, that's probably stress, not my real answer — can you check in with me after?"
+      If you tend to fawn under pressure (agreeing just to end the tension), it helps to know that about yourself ahead of time, not as a flaw, but as information. You might tell a trusted advocate in advance: "If I start agreeing to everything, that's probably stress, not my real answer. Can you check in with me after?"
     </div>
 
     <div class="term-block">
@@ -1024,18 +1157,18 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
 
     <div class="term-block">
       <span class="term-label">Build in recovery time</span>
-      Self-advocacy in stressful systems is genuinely draining, even when it goes well. Planning something restorative after a hard appointment isn't indulgent — it's part of being able to do this again next time.
+      Self-advocacy in stressful systems is genuinely draining, even when it goes well. Planning something restorative after a hard appointment isn't indulgent. It's part of being able to do this again next time.
     </div>
 
     <div class="callout-box">
       <h3>You're allowed to get better at this slowly</h3>
-      <p style="margin:0;">This isn't a skill you either have or don't. It's a practice, the same way trust or safety is a practice — something you build rep by rep, not something you're supposed to arrive already knowing.</p>
+      <p style="margin:0;">This isn't a skill you either have or don't. It's a practice, the same way trust or safety is a practice, something you build rep by rep, not something you're supposed to arrive already knowing.</p>
     </div>
   </div>
 
   <div class="quiz" aria-label="Section 3 check-in">
     <div class="quiz-header"><h3>Quick check-in</h3></div>
-    <p class="quiz-sub">Not a test — just a chance to notice what shifted.</p>
+    <p class="quiz-sub">Not a test, just a chance to notice what shifted.</p>
 
     <div class="quiz-q" data-correct="b">
       <p class="qtext">1. Knowing your own stress pattern (like a tendency to fawn under pressure) is useful because:</p>
@@ -1063,11 +1196,11 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
     <div class="case-body">
       <div class="case-situation">
         <span class="label">The situation</span>
-        Priya realized she'd never once asked a server to fix an order, even when it was wrong — she'd just eat it anyway. She started practicing small asks deliberately: returning an item, asking a friend to reschedule.
+        Priya realized she'd never once asked a server to fix an order, even when it was wrong. She'd just eat it anyway. She started practicing small asks deliberately: returning an item, asking a friend to reschedule.
       </div>
       <div class="case-lens">
         <span class="label">Reading it through this lens</span>
-        Six months later, when a caseworker tried to deny her a service she was entitled to, Priya found herself saying, calmly, "I'd like to understand why, because my understanding is that I qualify" — a sentence that surprised her with how naturally it came out. The small reps had done their work before the big moment ever arrived.
+        Six months later, when a caseworker tried to deny her a service she was entitled to, Priya found herself saying, calmly, "I'd like to understand why, because my understanding is that I qualify", a sentence that surprised her with how naturally it came out. The small reps had done their work before the big moment ever arrived.
       </div>
     </div>
   </div>
@@ -1086,7 +1219,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
       <div class="progress-bar-fill" id="progress-fill"></div>
     </div>
     <p class="progress-note">
-      <span class="locked-msg">Keep going — you need 80% to unlock your certificate. You can retry any question above.</span>
+      <span class="locked-msg">Keep going. You need 80% to unlock your certificate. You can retry any question above.</span>
       <span class="passed-msg">You've passed! Enter your name below to generate your certificate.</span>
     </p>
   </div>
@@ -1100,8 +1233,8 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
 </section>
 
 <footer>
-  <p>Speaking Up for Yourself, Without Fighting Your Own Body — free for anyone with lived experience of homelessness.</p>
-  <p>&#169; 2026 Amanda J. Richer. All rights reserved. This course may not be reproduced, sold, or altered without written permission. Individuals are welcome to use it for their own learning and to share the link freely.</p>
+  <p>Speaking Up for Yourself, Without Fighting Your Own Body. Free for everyone.</p>
+  <p>Case studies and practice scenarios are composites, not real people. &#169; 2026 Amanda J. Richer. All rights reserved. This course may not be reproduced, sold, or altered without written permission. Individuals are welcome to use it for their own learning and to share the link freely.</p>
 </footer>
 
 </main>

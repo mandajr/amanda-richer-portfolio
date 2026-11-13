@@ -140,7 +140,7 @@ export default function App({ initialTab }) {
       threads: ['ai', 'animals', 'harmreduction'],
       proof: [
         'Co-founder, ShelterApp / OutreachApp',
-        'Built a local automation program that sharply scaled how many services can be added',
+        'Designed the find, enter, and audit program behind ShelterApp’s 72,000+ resources (Nov 2026)',
         'Rights World human-rights education app',
       ],
       links: [
@@ -226,7 +226,7 @@ export default function App({ initialTab }) {
   // CONTENT DATA
   // ─────────────────────────────────────────────
   const currentlyItems = [
-    'ShelterApp national resource database build-out (US and parts of Canada)',
+    'ShelterApp national resource database: 72,000+ resources and growing (US and parts of Canada)',
     'TBI & Homelessness research package: governance-ready deliverables',
   ];
 
@@ -371,7 +371,7 @@ export default function App({ initialTab }) {
       tools: ['Claude Code', 'Python', 'Playwright'],
       proof: [
         'Dramatically increased the team’s capacity to add and verify services',
-        'Add + audit across 60,000+ national listings, and growing, with duplicate-safety',
+        'Add + audit across 72,000+ national resources (Nov 2026), and growing, with duplicate-safety',
         'Fuzzy entity-matching + geocoding over open data (HRSA, OpenStreetMap)',
         'Designed the platform’s early empathetic chatbot (2019), with empathy built into the response logic, not just the wording',
       ],
